@@ -1,0 +1,23 @@
+{
+  "train_on": "2023_24",
+  "csv": "data/AI_Human_2024.csv",
+  "csv_sha256": "e0d9bdfc46dc20e6c4b5e8628c0f3fca45b718cd35fa42a89b609df1ccd75a13",
+  "max_words": 500,
+  "overlap_removed_from_2023_24": 1378,
+  "rows_after_filtering": 367813,
+  "split_sizes": {
+    "train": 294250,
+    "validation": 36781,
+    "test": 36782
+  },
+  "model": "google/bert_uncased_L-4_H-512_A-8",
+  "revision": "606e4d55252882ac25ba1f1d1a182075830f5a90",
+  "checkpoint": "checkpoints/checkpoint-36782",
+  "seed": 42,
+  "max_length": 256,
+  "epochs": 3,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "limit": null,
+  "best_validation_macro_f1": 0.9993954632147859
+}

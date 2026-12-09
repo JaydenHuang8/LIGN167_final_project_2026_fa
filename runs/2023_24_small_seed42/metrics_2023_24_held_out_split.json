@@ -1,0 +1,22 @@
+{
+  "samples": 36782,
+  "accuracy": 0.9995650046218258,
+  "macro_f1": 0.9995603266879572,
+  "ai_precision": 0.999514975142476,
+  "ai_recall": 0.999514975142476,
+  "confusion_matrix": [
+    [
+      20280,
+      8
+    ],
+    [
+      8,
+      16486
+    ]
+  ],
+  "trained_on": "2023_24",
+  "tested_on": "2023_24",
+  "test_set": "held_out_split",
+  "test_csv_sha256": "e0d9bdfc46dc20e6c4b5e8628c0f3fca45b718cd35fa42a89b609df1ccd75a13",
+  "by_source": null
+}

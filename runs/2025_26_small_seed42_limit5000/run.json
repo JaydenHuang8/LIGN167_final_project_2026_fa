@@ -1,0 +1,23 @@
+{
+  "train_on": "2025_26",
+  "csv": "data/AI Generated Essays Dataset_2025.csv",
+  "csv_sha256": "d77838637b6971708c020748c641139704d0971e40a37b546d692d72fb48fef1",
+  "max_words": 500,
+  "overlap_removed_from_2023_24": 1378,
+  "rows_after_filtering": 663,
+  "split_sizes": {
+    "train": 530,
+    "validation": 66,
+    "test": 67
+  },
+  "model": "google/bert_uncased_L-4_H-512_A-8",
+  "revision": "606e4d55252882ac25ba1f1d1a182075830f5a90",
+  "checkpoint": "checkpoints/checkpoint-34",
+  "seed": 42,
+  "max_length": 256,
+  "epochs": 3,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "limit": 5000,
+  "best_validation_macro_f1": 0.9623931623931624
+}

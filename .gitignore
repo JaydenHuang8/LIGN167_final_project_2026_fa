@@ -18,3 +18,13 @@ __pycache__/
 *.ckpt
 pytorch_model*.bin
 data/
+
+
+# Model checkpoints (large) — keep run.json and metrics files
+runs/*/checkpoints/
+
+# Hugging Face model downloads
+.cache/
+
+# Jupyter autosave folders
+.ipynb_checkpoints/
